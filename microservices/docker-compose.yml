@@ -1,0 +1,22 @@
+# Custo operacional dos Microsserviços (Aula 12):
+# No monolito, 1 comando (`npm run start`) ou 1 Dockerfile subia tudo.
+# Com microsserviços, precisamos orquestrar múltiplos containers, rede interna e variáveis de ambiente.
+services:
+  notificacoes-service:
+    build: ./notificacoes-service
+    container_name: notificacoes-service
+    ports:
+      - "3002:3002"
+    environment:
+      - PORT=3002
+
+  clinica-core-service:
+    build: ./clinica-core-service
+    container_name: clinica-core-service
+    ports:
+      - "3001:3001"
+    environment:
+      - PORT=3001
+      - NOTIFICACOES_SERVICE_URL=http://notificacoes-service:3002
+    depends_on:
+      - notificacoes-service
