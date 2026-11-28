@@ -3,7 +3,7 @@
 > **Disciplina:** Arquitetura de Software (ULBRA)  
 > **Sistema sorteado:** Agendamento em Clínica (`pacientes`, `profissionais`, `agenda`, `consultas`, `notificacoes`)  
 > **Fluxo principal:** Paciente agenda uma consulta  
-> **Integrantes do grupo:** _(preencher com os nomes completos antes da entrega)_
+> **Integrantes do grupo:** Abner Bergmüller, Lucas Roldão e Nicolas Oliveira
 
 ---
 
