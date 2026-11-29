@@ -123,7 +123,8 @@ Invoke-RestMethod -Method POST -Uri http://localhost:3001/consultas `
 
 ## Documentação Completa da Entrega
 
+- [Resumo do Projeto (Leia Antes do Roteiro)](docs/resumo-projeto.md)
+- [Roteiro de Apresentação (Dividido para 3 Pessoas)](docs/roteiro-apresentacao.md)
 - [Diagrama da Arquitetura e Marcação `✂️`](docs/arquitetura-monolito.md)
 - [Caminho da Requisição (Monolito vs. Microsserviços)](docs/caminho-requisicao.md)
 - [Comparativo Monolito vs. Microsserviços (4 Eixos da Aula 12)](docs/comparativo-monolito-vs-microsservicos.md)
-- [Roteiro de Apresentação (5 Minutos)](docs/roteiro-apresentacao.md)
